@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<SplitPane dividerPositions="0.6" prefHeight="600.0" prefWidth="800.0" orientation="VERTICAL" xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1" fx:controller="ma.examen.controller.CoursController">
+    <items>
+        <AnchorPane>
+            <children>
+                <TableView fx:id="coursTable" layoutX="10.0" layoutY="10.0" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
+                    <columns>
+                        <TableColumn fx:id="colCode" prefWidth="100.0" text="Code" />
+                        <TableColumn fx:id="colNom" prefWidth="250.0" text="Nom du Cours" />
+                        <TableColumn fx:id="colDescription" prefWidth="300.0" text="Description" />
+                    </columns>
+                </TableView>
+            </children>
+        </AnchorPane>
+
+        <AnchorPane>
+            <children>
+                <HBox spacing="20.0" layoutX="20.0" layoutY="20.0" AnchorPane.bottomAnchor="20.0" AnchorPane.leftAnchor="20.0" AnchorPane.rightAnchor="20.0" AnchorPane.topAnchor="20.0">
+                    <children>
+                        <GridPane vgap="10.0" hgap="10.0">
+                            <children>
+                                <Label text="Code :" GridPane.rowIndex="0" />
+                                <TextField fx:id="codeField" GridPane.columnIndex="1" GridPane.rowIndex="0" />
+
+                                <Label text="Nom :" GridPane.rowIndex="1" />
+                                <TextField fx:id="nomField" GridPane.columnIndex="1" GridPane.rowIndex="1" />
+
+                                <Label text="Description :" GridPane.rowIndex="2" />
+                                <TextArea fx:id="descriptionArea" prefRowCount="2" GridPane.columnIndex="1" GridPane.rowIndex="2" />
+                            </children>
+                        </GridPane>
+
+                        <VBox spacing="10.0" alignment="CENTER_LEFT">
+                            <children>
+                                <Button text="Nouveau" onAction="#handleNew" maxWidth="Infinity" />
+                                <Button text="Enregistrer" onAction="#handleSave" maxWidth="Infinity" />
+                                <Button text="Supprimer" onAction="#handleDelete" maxWidth="Infinity" style="-fx-background-color: #ffcccc;" />
+                            </children>
+                        </VBox>
+                    </children>
+                </HBox>
+            </children>
+        </AnchorPane>
+    </items>
+</SplitPane>

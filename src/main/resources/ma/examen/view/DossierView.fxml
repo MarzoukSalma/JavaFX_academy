@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane prefHeight="300.0" prefWidth="450.0" xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1" fx:controller="ma.examen.controller.DossierController">
+    <children>
+        <VBox spacing="20.0" layoutX="25.0" layoutY="25.0" AnchorPane.bottomAnchor="25.0" AnchorPane.leftAnchor="25.0" AnchorPane.rightAnchor="25.0" AnchorPane.topAnchor="25.0">
+            <children>
+                <Label text="Dossier Administratif" style="-fx-font-size: 20px; -fx-font-weight: bold; -fx-text-fill: #2c3e50;" />
+
+                <GridPane vgap="15.0" hgap="10.0">
+                    <children>
+                        <Label text="Étudiant :" GridPane.rowIndex="0" style="-fx-font-weight: bold;" />
+                        <TextField fx:id="nomEleveField" editable="false" style="-fx-background-color: #e0e0e0;" GridPane.columnIndex="1" GridPane.rowIndex="0" />
+
+                        <Label text="N° Inscription :" GridPane.rowIndex="1" />
+                        <TextField fx:id="numInscriptionField" promptText="Ex: INS-2024-001" GridPane.columnIndex="1" GridPane.rowIndex="1" />
+
+                        <Label text="Date Création :" GridPane.rowIndex="2" />
+                        <DatePicker fx:id="dateCreationPicker" GridPane.columnIndex="1" GridPane.rowIndex="2" />
+                    </children>
+                    <columnConstraints>
+                        <ColumnConstraints minWidth="120.0" />
+                        <ColumnConstraints hgrow="ALWAYS" />
+                    </columnConstraints>
+                </GridPane>
+
+                <Label fx:id="messageLabel" textFill="#e74c3c" wrapText="true"/>
+
+                <HBox spacing="10.0" alignment="CENTER_RIGHT">
+                    <children>
+                        <Button text="Annuler" onAction="#handleCancel" cancelButton="true" />
+                        <Button text="Valider le Dossier" onAction="#handleSave" defaultButton="true" style="-fx-background-color: #3498db; -fx-text-fill: white;" />
+                    </children>
+                </HBox>
+            </children>
+        </VBox>
+    </children>
+</AnchorPane>

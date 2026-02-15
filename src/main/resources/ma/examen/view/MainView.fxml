@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Tab?>
+<?import javafx.scene.control.TabPane?>
+<?import javafx.scene.layout.BorderPane?>
+
+<BorderPane prefHeight="650.0" prefWidth="900.0" xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1">
+    <center>
+        <TabPane tabClosingPolicy="UNAVAILABLE" BorderPane.alignment="CENTER">
+            <tabs>
+                <Tab text="Gestion des Filières">
+                    <content>
+                        <fx:include source="FiliereView.fxml"/>
+                    </content>
+                </Tab>
+
+                <Tab text="Gestion des Étudiants">
+                    <content>
+                        <fx:include source="EleveView.fxml"/>
+                    </content>
+                </Tab>
+
+                <Tab text="Gestion des Cours">
+                    <content>
+                        <fx:include source="CoursView.fxml"/>
+                    </content>
+                </Tab>
+            </tabs>
+        </TabPane>
+    </center>
+</BorderPane>

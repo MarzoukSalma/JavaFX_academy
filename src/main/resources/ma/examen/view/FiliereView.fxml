@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<SplitPane dividerPositions="0.4" prefHeight="600.0" prefWidth="800.0" xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1" fx:controller="ma.examen.controller.FiliereController">
+    <items>
+        <AnchorPane minHeight="0.0" minWidth="0.0" prefHeight="160.0" prefWidth="100.0">
+            <children>
+                <TableView fx:id="filiereTable" layoutX="14.0" layoutY="14.0" prefHeight="598.0" prefWidth="317.0" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
+                    <columns>
+                        <TableColumn fx:id="colId" prefWidth="50.0" text="ID" />
+                        <TableColumn fx:id="colCode" prefWidth="80.0" text="Code" />
+                        <TableColumn fx:id="colNom" prefWidth="180.0" text="Intitulé" />
+                    </columns>
+                </TableView>
+            </children>
+        </AnchorPane>
+
+        <AnchorPane minHeight="0.0" minWidth="0.0" prefHeight="160.0" prefWidth="100.0">
+            <children>
+                <VBox spacing="15.0" layoutX="20.0" layoutY="20.0" AnchorPane.leftAnchor="20.0" AnchorPane.rightAnchor="20.0" AnchorPane.topAnchor="20.0">
+                    <children>
+                        <Label text="Détails de la Filière" style="-fx-font-size: 18px; -fx-font-weight: bold;"/>
+
+                        <GridPane vgap="10.0" hgap="10.0">
+                            <children>
+                                <Label text="Code :" GridPane.rowIndex="0" />
+                                <TextField fx:id="codeField" GridPane.columnIndex="1" GridPane.rowIndex="0" />
+
+                                <Label text="Intitulé :" GridPane.rowIndex="1" />
+                                <TextField fx:id="nomField" GridPane.columnIndex="1" GridPane.rowIndex="1" />
+                            </children>
+                            <columnConstraints>
+                                <ColumnConstraints hgrow="SOMETIMES" maxWidth="100.0" minWidth="10.0" prefWidth="80.0" />
+                                <ColumnConstraints hgrow="ALWAYS" minWidth="10.0" prefWidth="200.0" />
+                            </columnConstraints>
+                        </GridPane>
+
+                        <HBox spacing="10.0" alignment="CENTER_LEFT">
+                            <children>
+                                <Button text="Nouveau" onAction="#handleNew" />
+                                <Button text="Enregistrer" onAction="#handleSave" />
+                                <Button text="Supprimer" onAction="#handleDelete" style="-fx-background-color: #ffcccc;" />
+                            </children>
+                        </HBox>
+                    </children>
+                </VBox>
+            </children>
+        </AnchorPane>
+    </items>
+</SplitPane>
